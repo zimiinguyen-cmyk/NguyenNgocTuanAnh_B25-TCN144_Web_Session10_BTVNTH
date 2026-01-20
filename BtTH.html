@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>Food Blog</title>
+
+<style>
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+header{
+    background:#111;
+    color:#fff;
+    padding:15px 40px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+header h1{
+    font-size:20px;
+    color:#f1c40f;
+}
+
+header nav a{
+    color:#ccc;
+    margin-left:20px;
+    text-decoration:none;
+    font-size:14px;
+}
+
+header nav a:hover{
+    color:#fff;
+}
+
+
+body{
+    background:#f3f3f3;
+}
+
+.container{
+    max-width:1200px;
+    margin:40px auto;
+    display:flex;
+    gap:30px;
+    padding:0 20px;
+}
+
+.card{
+    background:#fff;
+    border-radius:10px;
+    padding:20px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    flex:1;
+}
+
+.card h3{
+    color:#f1b400;
+    margin-bottom:10px;
+}
+
+.card p{
+    font-size:14px;
+    line-height:1.6;
+    color:#555;
+}
+
+.card img{
+    width:100%;
+    border-radius:8px;
+    margin-top:15px;
+}
+
+footer{
+    background:#111;
+    color:#aaa;
+    text-align:left;
+    padding:15px 40px;
+    font-size:13px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Food Blog</h1>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Recipes</a>
+        <a href="#">Menu</a>
+    </nav>
+</header>
+
+<div class="container">
+
+    <div class="card">
+        <h3>Món Khai Vị</h3>
+        <p>
+            Appetizer (món khai vị) là món ăn hoặc đồ uống nhẹ
+            nhằm phục vụ trước bữa chính nhằm kích thích vị giác,
+            đánh thức sự thèm ăn cho các món tiếp theo....
+        </p>
+        <img src="sushidippedinshrimppaste.jpg" alt="">
+    </div>
+
+    <div class="card">
+        <h3>Món Chính</h3>
+        <p>
+            Main course (món chính) là phần quan trọng nhất,
+            thường được phục vụ sau món khai vị như súp, gỏi, salad....
+        </p>
+        <img src="rarebeef.jpg" alt="">
+    </div>
+
+    <div class="card">
+        <h3>Món Tráng Miệng</h3>
+        <p>
+            Món tráng miệng là món ăn ngọt hoặc món nhẹ
+            dùng sau bữa ăn chính, giúp kết thúc bữa ăn một cách trọn vẹn....
+        </p>
+        <img src="icecream.jpg" alt="">
+    </div>
+
+</div>
+
+<footer>
+    &copy 2025 Food Blog. All rights reserved.
+</footer>
+
+</body>
+</html>
